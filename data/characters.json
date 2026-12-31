@@ -1,0 +1,226 @@
+{
+  "updated": "2026-12-31",
+  "count": 22,
+  "characters": [
+    {
+      "name": "顾清晏",
+      "age": 30,
+      "job": "医生",
+      "heightBand": "标准",
+      "bodyTier": "匀称",
+      "chestSize": "适中",
+      "heightCm": 166,
+      "weightKg": 56
+    },
+    {
+      "name": "白小满",
+      "age": 25,
+      "job": "美妆博主",
+      "heightBand": "标准",
+      "bodyTier": "清瘦",
+      "chestSize": "小巧",
+      "heightCm": 162,
+      "weightKg": 50
+    },
+    {
+      "name": "程朵朵",
+      "age": 22,
+      "job": "插画师",
+      "heightBand": "娇小",
+      "bodyTier": "匀称",
+      "chestSize": "适中",
+      "heightCm": 158,
+      "weightKg": 52
+    },
+    {
+      "name": "沈静姝",
+      "age": 45,
+      "job": "茶艺师",
+      "heightBand": "标准",
+      "bodyTier": "丰盈",
+      "chestSize": "适中",
+      "heightCm": 164,
+      "weightKg": 58
+    },
+    {
+      "name": "周慧兰",
+      "age": 38,
+      "job": "餐厅老板",
+      "heightBand": "标准",
+      "bodyTier": "圆润",
+      "chestSize": "丰满",
+      "heightCm": 163,
+      "weightKg": 64
+    },
+    {
+      "name": "林小鹿",
+      "age": 20,
+      "job": "大学生",
+      "heightBand": "标准",
+      "bodyTier": "清瘦",
+      "chestSize": "小巧",
+      "heightCm": 160,
+      "weightKg": 48
+    },
+    {
+      "name": "吴秀英",
+      "age": 40,
+      "job": "超市老板",
+      "heightBand": "标准",
+      "bodyTier": "圆润",
+      "chestSize": "丰满",
+      "heightCm": 161,
+      "weightKg": 63
+    },
+    {
+      "name": "高雅琴",
+      "age": 37,
+      "job": "瑜伽馆主",
+      "heightBand": "标准",
+      "bodyTier": "清瘦",
+      "chestSize": "适中",
+      "heightCm": 168,
+      "weightKg": 54
+    },
+    {
+      "name": "沈清漪",
+      "age": 24,
+      "job": "建筑设计师",
+      "heightBand": "标准",
+      "bodyTier": "清瘦",
+      "chestSize": "小巧",
+      "heightCm": 168,
+      "weightKg": 52
+    },
+    {
+      "name": "秦思雨",
+      "age": 27,
+      "job": "健身教练",
+      "heightBand": "高挑",
+      "bodyTier": "清瘦",
+      "chestSize": "适中",
+      "heightCm": 172,
+      "weightKg": 58
+    },
+    {
+      "name": "许一诺",
+      "age": 23,
+      "job": "程序员",
+      "heightBand": "超高",
+      "bodyTier": "清瘦",
+      "chestSize": "小巧",
+      "heightCm": 182,
+      "weightKg": 63
+    },
+    {
+      "name": "陆曼婷",
+      "age": 35,
+      "job": "酒店经理",
+      "heightBand": "标准",
+      "bodyTier": "圆润",
+      "chestSize": "丰满",
+      "heightCm": 165,
+      "weightKg": 68
+    },
+    {
+      "name": "林晚棠",
+      "age": 27,
+      "job": "主持人",
+      "heightBand": "高挑",
+      "bodyTier": "清瘦",
+      "chestSize": "小巧",
+      "heightCm": 172,
+      "weightKg": 56
+    },
+    {
+      "name": "宋甜甜",
+      "age": 21,
+      "job": "甜品师",
+      "heightBand": "娇小",
+      "bodyTier": "丰盈",
+      "chestSize": "适中",
+      "heightCm": 156,
+      "weightKg": 54
+    },
+    {
+      "name": "乔小禾",
+      "age": 29,
+      "job": "幼儿园老师",
+      "heightBand": "标准",
+      "bodyTier": "匀称",
+      "chestSize": "适中",
+      "heightCm": 160,
+      "weightKg": 53
+    },
+    {
+      "name": "裴晚晴",
+      "age": 42,
+      "job": "企业高管",
+      "heightBand": "标准",
+      "bodyTier": "匀称",
+      "chestSize": "适中",
+      "heightCm": 167,
+      "weightKg": 57
+    },
+    {
+      "name": "姜亦然",
+      "age": 31,
+      "job": "时尚买手",
+      "heightBand": "高挑",
+      "bodyTier": "丰盈",
+      "chestSize": "丰满",
+      "heightCm": 175,
+      "weightKg": 68
+    },
+    {
+      "name": "苏晴",
+      "age": 28,
+      "job": "摄影师",
+      "heightBand": "标准",
+      "bodyTier": "丰盈",
+      "chestSize": "丰满",
+      "heightCm": 168,
+      "weightKg": 62
+    },
+    {
+      "name": "唐婉清",
+      "age": 26,
+      "job": "钢琴老师",
+      "heightBand": "标准",
+      "bodyTier": "匀称",
+      "chestSize": "适中",
+      "heightCm": 165,
+      "weightKg": 56
+    },
+    {
+      "name": "叶蓁蓁",
+      "age": 32,
+      "job": "花店老板",
+      "heightBand": "标准",
+      "bodyTier": "圆润",
+      "chestSize": "丰满",
+      "heightCm": 163,
+      "weightKg": 62
+    },
+    {
+      "name": "李静",
+      "age": 34,
+      "job": "护士",
+      "heightBand": "娇小",
+      "bodyTier": "匀称",
+      "chestSize": "适中",
+      "heightCm": 157,
+      "weightKg": 51
+    },
+    {
+      "name": "韩雪",
+      "age": 33,
+      "job": "模特",
+      "heightBand": "超高",
+      "bodyTier": "丰盈",
+      "chestSize": "丰满",
+      "heightCm": 183,
+      "weightKg": 74
+    }
+  ]
+}
