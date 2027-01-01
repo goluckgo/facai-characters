@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "count": 22,
+  "updated": "2027-01-01",
+  "count": 58,
   "characters": [
     {
       "name": "顾清晏",
@@ -221,6 +221,366 @@
       "chestSize": "丰满",
       "heightCm": 183,
       "weightKg": 74
+    },
+    {
+      "name": "罗玉兰",
+      "age": 39,
+      "job": "服装店老板",
+      "heightBand": "娇小",
+      "bodyTier": "圆润",
+      "chestSize": "丰满",
+      "heightCm": 158,
+      "weightKg": 59
+    },
+    {
+      "name": "魏兰英",
+      "age": 43,
+      "job": "律师",
+      "heightBand": "高挑",
+      "bodyTier": "圆润",
+      "chestSize": "适中",
+      "heightCm": 173,
+      "weightKg": 70
+    },
+    {
+      "name": "孙丽华",
+      "age": 44,
+      "job": "房产经纪",
+      "heightBand": "高挑",
+      "bodyTier": "匀称",
+      "chestSize": "丰满",
+      "heightCm": 174,
+      "weightKg": 62
+    },
+    {
+      "name": "郑明珠",
+      "age": 24,
+      "job": "空乘",
+      "heightBand": "超高",
+      "bodyTier": "匀称",
+      "chestSize": "适中",
+      "heightCm": 181,
+      "weightKg": 67
+    },
+    {
+      "name": "赵英姿",
+      "age": 36,
+      "job": "排球教练",
+      "heightBand": "超高",
+      "bodyTier": "清瘦",
+      "chestSize": "适中",
+      "heightCm": 184,
+      "weightKg": 64
+    },
+    {
+      "name": "马秀珍",
+      "age": 41,
+      "job": "厨师长",
+      "heightBand": "超高",
+      "bodyTier": "圆润",
+      "chestSize": "小巧",
+      "heightCm": 182,
+      "weightKg": 78
+    },
+    {
+      "name": "何佳怡",
+      "age": 26,
+      "job": "图书管理员",
+      "heightBand": "娇小",
+      "bodyTier": "丰盈",
+      "chestSize": "小巧",
+      "heightCm": 156,
+      "weightKg": 54
+    },
+    {
+      "name": "许清辞",
+      "age": 31,
+      "job": "配音演员",
+      "heightBand": "娇小",
+      "bodyTier": "清瘦",
+      "chestSize": "丰满",
+      "heightCm": 157,
+      "weightKg": 47
+    },
+    {
+      "name": "唐小渔",
+      "age": 24,
+      "job": "水族馆饲养员",
+      "heightBand": "娇小",
+      "bodyTier": "清瘦",
+      "chestSize": "小巧",
+      "heightCm": 155,
+      "weightKg": 45
+    },
+    {
+      "name": "罗清荷",
+      "age": 28,
+      "job": "古筝老师",
+      "heightBand": "娇小",
+      "bodyTier": "清瘦",
+      "chestSize": "适中",
+      "heightCm": 158,
+      "weightKg": 47
+    },
+    {
+      "name": "周小梅",
+      "age": 35,
+      "job": "面包师",
+      "heightBand": "娇小",
+      "bodyTier": "匀称",
+      "chestSize": "小巧",
+      "heightCm": 156,
+      "weightKg": 50
+    },
+    {
+      "name": "田笑笑",
+      "age": 30,
+      "job": "舞蹈老师",
+      "heightBand": "娇小",
+      "bodyTier": "匀称",
+      "chestSize": "丰满",
+      "heightCm": 157,
+      "weightKg": 51
+    },
+    {
+      "name": "秦婉",
+      "age": 23,
+      "job": "美甲师",
+      "heightBand": "娇小",
+      "bodyTier": "丰盈",
+      "chestSize": "丰满",
+      "heightCm": 158,
+      "weightKg": 55
+    },
+    {
+      "name": "王桂枝",
+      "age": 36,
+      "job": "家政老板",
+      "heightBand": "娇小",
+      "bodyTier": "圆润",
+      "chestSize": "小巧",
+      "heightCm": 156,
+      "weightKg": 57
+    },
+    {
+      "name": "刘美玲",
+      "age": 25,
+      "job": "奶茶店老板",
+      "heightBand": "娇小",
+      "bodyTier": "圆润",
+      "chestSize": "适中",
+      "heightCm": 157,
+      "weightKg": 58
+    },
+    {
+      "name": "方玉桐",
+      "age": 42,
+      "job": "出版社编辑",
+      "heightBand": "标准",
+      "bodyTier": "清瘦",
+      "chestSize": "丰满",
+      "heightCm": 166,
+      "weightKg": 53
+    },
+    {
+      "name": "陈思雨",
+      "age": 26,
+      "job": "翻译",
+      "heightBand": "标准",
+      "bodyTier": "匀称",
+      "chestSize": "小巧",
+      "heightCm": 163,
+      "weightKg": 54
+    },
+    {
+      "name": "王小雨",
+      "age": 28,
+      "job": "导游",
+      "heightBand": "标准",
+      "bodyTier": "匀称",
+      "chestSize": "丰满",
+      "heightCm": 165,
+      "weightKg": 56
+    },
+    {
+      "name": "李晓曼",
+      "age": 30,
+      "job": "普拉提教练",
+      "heightBand": "标准",
+      "bodyTier": "丰盈",
+      "chestSize": "小巧",
+      "heightCm": 164,
+      "weightKg": 59
+    },
+    {
+      "name": "赵梅",
+      "age": 36,
+      "job": "咖啡馆主",
+      "heightBand": "标准",
+      "bodyTier": "圆润",
+      "chestSize": "小巧",
+      "heightCm": 162,
+      "weightKg": 62
+    },
+    {
+      "name": "孙梅",
+      "age": 40,
+      "job": "珠宝店主",
+      "heightBand": "标准",
+      "bodyTier": "圆润",
+      "chestSize": "适中",
+      "heightCm": 164,
+      "weightKg": 63
+    },
+    {
+      "name": "芙蕾雅",
+      "age": 32,
+      "job": "滑雪教练",
+      "heightBand": "高挑",
+      "bodyTier": "丰盈",
+      "chestSize": "适中",
+      "heightCm": 175,
+      "weightKg": 67
+    },
+    {
+      "name": "安娜",
+      "age": 27,
+      "job": "芭蕾舞者",
+      "heightBand": "高挑",
+      "bodyTier": "清瘦",
+      "chestSize": "丰满",
+      "heightCm": 173,
+      "weightKg": 57
+    },
+    {
+      "name": "伊莎贝拉",
+      "age": 26,
+      "job": "桑巴舞者",
+      "heightBand": "高挑",
+      "bodyTier": "匀称",
+      "chestSize": "小巧",
+      "heightCm": 174,
+      "weightKg": 61
+    },
+    {
+      "name": "索菲亚",
+      "age": 34,
+      "job": "弗拉明戈舞者",
+      "heightBand": "高挑",
+      "bodyTier": "匀称",
+      "chestSize": "适中",
+      "heightCm": 172,
+      "weightKg": 60
+    },
+    {
+      "name": "莱拉",
+      "age": 29,
+      "job": "肚皮舞者",
+      "heightBand": "高挑",
+      "bodyTier": "丰盈",
+      "chestSize": "小巧",
+      "heightCm": 173,
+      "weightKg": 66
+    },
+    {
+      "name": "佐藤雪乃",
+      "age": 30,
+      "job": "消防员",
+      "heightBand": "高挑",
+      "bodyTier": "圆润",
+      "chestSize": "小巧",
+      "heightCm": 173,
+      "weightKg": 71
+    },
+    {
+      "name": "卡佳·诺瓦克",
+      "age": 35,
+      "job": "警察",
+      "heightBand": "高挑",
+      "bodyTier": "圆润",
+      "chestSize": "丰满",
+      "heightCm": 174,
+      "weightKg": 72
+    },
+    {
+      "name": "瓦伦蒂娜·罗哈斯",
+      "age": 31,
+      "job": "飞行员",
+      "heightBand": "超高",
+      "bodyTier": "清瘦",
+      "chestSize": "丰满",
+      "heightCm": 182,
+      "weightKg": 63
+    },
+    {
+      "name": "朱莉娅·罗西",
+      "age": 38,
+      "job": "检察官",
+      "heightBand": "超高",
+      "bodyTier": "匀称",
+      "chestSize": "小巧",
+      "heightCm": 183,
+      "weightKg": 69
+    },
+    {
+      "name": "卡梅拉·席尔瓦",
+      "age": 44,
+      "job": "歌剧演员",
+      "heightBand": "超高",
+      "bodyTier": "匀称",
+      "chestSize": "丰满",
+      "heightCm": 182,
+      "weightKg": 70
+    },
+    {
+      "name": "英格丽德·拉尔森",
+      "age": 30,
+      "job": "兽医",
+      "heightBand": "超高",
+      "bodyTier": "丰盈",
+      "chestSize": "小巧",
+      "heightCm": 181,
+      "weightKg": 72
+    },
+    {
+      "name": "特蕾莎·诺沃特娜",
+      "age": 33,
+      "job": "室内设计师",
+      "heightBand": "超高",
+      "bodyTier": "丰盈",
+      "chestSize": "适中",
+      "heightCm": 183,
+      "weightKg": 73
+    },
+    {
+      "name": "阮明珠",
+      "age": 28,
+      "job": "牙医",
+      "heightBand": "超高",
+      "bodyTier": "圆润",
+      "chestSize": "适中",
+      "heightCm": 182,
+      "weightKg": 79
+    },
+    {
+      "name": "埃莱娜·帕帕斯",
+      "age": 39,
+      "job": "民宿老板",
+      "heightBand": "超高",
+      "bodyTier": "圆润",
+      "chestSize": "丰满",
+      "heightCm": 184,
+      "weightKg": 81
+    },
+    {
+      "name": "艾诺·科尔霍宁",
+      "age": 41,
+      "job": "极地导游",
+      "heightBand": "高挑",
+      "bodyTier": "清瘦",
+      "chestSize": "适中",
+      "heightCm": 176,
+      "weightKg": 59
     }
   ]
 }
